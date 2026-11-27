@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Our 3rd Anniversary</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#fff3f4;color:#4a2a33;font:17px/1.65 Nunito,system-ui,sans-serif;text-align:center;overflow-x:hidden}
+h1,h2{font-family:'Great Vibes',cursive;font-weight:400;color:#8a2442;margin:0 0 12px;line-height:1.25}
+h1{font-size:54px}h2{font-size:42px}
+button{font:700 17px Nunito,sans-serif;border:0;border-radius:99px;padding:14px 28px;background:#a83250;color:#fff;cursor:pointer}
+button:focus-visible{outline:3px solid #4a2a33;outline-offset:3px}
+#cover{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px;padding:24px}
+#env{background:none;padding:0;animation:bob 2.4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-10px)}}
+#main{display:none}
+section{max-width:900px;margin:0 auto;padding:56px 20px}
+.count{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+.count div{background:#fff;border-radius:16px;padding:12px;min-width:76px;box-shadow:0 4px 14px #a8325022}
+.count b{display:block;font-size:30px;color:#a83250;font-variant-numeric:tabular-nums}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:18px}
+.pol{background:#fff;color:#4a2a33;border-radius:4px;padding:8px 8px 6px;box-shadow:0 6px 18px #4a2a3326;transform:rotate(-2deg);transition:transform .2s;font-size:14px}
+.pol:nth-child(even){transform:rotate(2deg)}
+.pol:hover{transform:scale(1.04)}
+.pol img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;margin-bottom:6px}
+.letter{background:#fff;border-radius:16px;padding:32px 24px;text-align:left;max-width:600px;margin:0 auto;box-shadow:0 8px 28px #a8325022}
+#view{display:none;position:fixed;inset:0;background:#2a1219ee;align-items:center;justify-content:center;flex-direction:column;gap:16px;padding:16px;z-index:5}
+#view img{max-width:100%;max-height:80vh;border:6px solid #fff}
+.h{position:fixed;top:-30px;color:#e0607e;pointer-events:none;animation:fall 5s linear forwards;z-index:4}
+@keyframes fall{to{transform:translateY(110vh) rotate(180deg)}}
+body{padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom);-webkit-tap-highlight-color:transparent}
+button{touch-action:manipulation;min-height:48px}
+#cover{min-height:100svh}
+section{padding:44px 18px}
+.grid{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:14px 9vw;margin:0 -18px;scrollbar-width:none}
+.pol,.pol:nth-child(even),.pol:hover{flex:0 0 min(78vw,320px);min-width:0;scroll-snap-align:center;transform:none;transition:none;font-size:17px}
+.nav{display:flex;justify-content:center;align-items:center;gap:16px}
+.nav button{width:52px;padding:0}
+#game{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;max-width:380px;margin:12px auto}
+.card{position:relative;aspect-ratio:3/4;padding:0;background:none;perspective:600px}
+.card span{position:absolute;inset:0;border-radius:14px;backface-visibility:hidden;-webkit-backface-visibility:hidden;transition:transform .45s cubic-bezier(.3,1.6,.5,1);display:flex;align-items:center;justify-content:center;border:3px solid #fff;box-shadow:0 4px 10px #a8325033;overflow:hidden}
+.card .f{background:#f6a9bc;font-size:34px}
+.card .b{transform:rotateY(180deg);background:#fff}
+.card img{width:100%;height:100%;object-fit:cover}
+.card.on .f{transform:rotateY(-180deg)}.card.on .b{transform:none}
+.card.done{animation:pop .6s}
+@keyframes pop{40%{transform:scale(1.12) rotate(-4deg)}70%{transform:scale(.96) rotate(3deg)}}
+.spark{position:fixed;pointer-events:none;z-index:6;font-size:20px;animation:burst .9s ease-out forwards}
+@keyframes burst{to{transform:translate(var(--x),var(--y)) scale(.3) rotate(120deg);opacity:0}}
+.float{position:fixed;bottom:-40px;pointer-events:none;z-index:0;opacity:.45;animation:rise 9s linear forwards}
+@keyframes rise{to{transform:translate(30px,-110vh) rotate(25deg)}}
+#main section{position:relative;z-index:1}
+h1,h2{animation:wig 3s ease-in-out infinite}
+@keyframes wig{50%{transform:rotate(-1.5deg) scale(1.03)}}
+.link{background:none;color:#8a2442;text-decoration:underline}
+#letterwrap{display:none}
+#scratch{position:relative;width:300px;max-width:100%;height:160px;margin:0 auto;background:#fff;border-radius:16px;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:16px;font-weight:700;color:#8a2442;user-select:none}
+#scratch canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none}
+@media (prefers-reduced-motion:reduce){#env{animation:none}.h{display:none}}
+</style>
+</head>
+<body>
+<div id="cover">
+ <h1>For Portia</h1>
+ <button id="env" aria-label="Open your letter">
+  <svg width="230" height="160" viewBox="0 0 230 160" aria-hidden="true"><rect x="3" y="3" width="224" height="154" rx="12" fill="#f6c9d2" stroke="#a83250" stroke-width="3"/><path d="M5 8L115 92L225 8M5 154L85 70M225 154L145 70" fill="none" stroke="#a83250" stroke-width="3"/><path d="M115 118C95 104 88 95 88 85c0-14 20-18 27-5 7-13 27-9 27 5 0 10-7 19-27 33z" fill="#a83250"/></svg>
+ </button>
+ <div>Tap the envelope</div>
+</div>
+<div id="main">
+ <section>
+  <h1>Happy 3rd Anniversary</h1>
+  <p>November 24, 2023 – November 24, 2026<br>and still counting</p>
+  <div class="count" id="count"></div>
+ </section>
+ <section><h2>Our little moments</h2><p>Swipe through. Tap a photo to see it bigger.</p><div class="grid" id="grid"></div>
+ <div class="nav"><button id="prev" aria-label="Previous photo">‹</button><span id="pos">1 / 11</span><button id="next" aria-label="Next photo">›</button></div></section>
+ <section>
+  <h2>Match our memories</h2>
+  <p id="score" aria-live="polite">Find all 6 pairs to unlock your letter 💌</p>
+  <div id="game"></div>
+  
+ </section>
+ <section id="letterwrap">
+  <h2>A letter for you</h2>
+  <div class="letter">
+      <p>My love,</p>
+   <p>Happy 3rd anniversary! These are some of the photos we took together for the past years. Looking back, from outdoor trips and movie nights to beaches and mountains, my favorite part of every one is you.</p>
+   <p>Thank you so much for 3 years of laughing at my corny jokes, travel prince (passenger princess naman kita hahaha), teaching me things in life, and syempre for choosing me everyday.</p>
+   <p>I love you so much today, tomorrow, and all the days after.</p>
+   <p>Yours forever,<br>Ju</p>
+  </div>
+ </section>
+ <section>
+  <h2>A little secret</h2><p>Scratch it with your finger</p>
+  <div id="scratch">I would choose you again, every single day. ♥</div>
+  
+ </section>
+ <section>
+  <h2>One last question</h2>
+  <p id="q">Will you keep going on adventures with me?</p>
+  <p><button id="yes">Yes</button> <button id="yes2">Of course yes</button></p>
+ </section>
+</div>
+<div id="view" role="dialog" aria-label="Photo"><img alt=""><button>Close</button></div>
+<script>
+const $=s=>document.querySelector(s);
+function hearts(n){for(let i=0;i<n;i++){const h=document.createElement('span');h.className='h';h.textContent='♥';h.style.left=Math.random()*96+'vw';h.style.fontSize=14+Math.random()*24+'px';h.style.animationDelay=Math.random()*2+'s';document.body.appendChild(h);setTimeout(()=>h.remove(),7500)}}
+$('#env').onclick=()=>{$('#cover').style.display='none';$('#main').style.display='block';scrollTo(0,0);hearts(40)};
+const caps=['Movie date','Ocean Park','Ramen night','Airplane selfie','Golden hour @ KK','Tanay','Cuties','Beach day','Mt. Kulago, 913 masl','Roty Peaks','My favorite view'];
+caps.forEach((c,i)=>{const b=document.createElement('button');b.className='pol';b.style.borderRadius='4px';b.style.padding='8px';b.style.background='#fff';b.style.color='#4a2a33';b.innerHTML=`<img src="img/${i}.jpg" alt="${c}" loading="lazy">${c}`;b.onclick=()=>{$('#view img').src=`img/${i}.jpg`;$('#view img').alt=c;$('#view').style.display='flex';$('#view button').focus()};$('#grid').appendChild(b)});
+$('#view').onclick=e=>{if(e.target.tagName!=='IMG')$('#view').style.display='none'};
+addEventListener('keydown',e=>{if(e.key==='Escape')$('#view').style.display='none'});
+const start=new Date('2023-11-24T00:00:00+08:00');
+function tick(){let s=Math.floor((Date.now()-start)/1000);const v=[['days',86400],['hours',3600],['minutes',60],['seconds',1]].map(([l,n])=>{const x=Math.floor(s/n);s%=n;return`<div><b>${x}</b>${l}</div>`});$('#count').innerHTML=v.join('')}
+tick();setInterval(tick,1000);
+for(const id of ['#yes','#yes2'])$(id).onclick=()=>{$('#q').textContent="Best answer ever. I love you!";hearts(80)};
+const g=$('#grid');
+const at=()=>{const m=g.scrollLeft+g.clientWidth/2;let best=0,d=1e9;[...g.children].forEach((c,i)=>{const x=Math.abs(c.offsetLeft-g.offsetLeft+c.offsetWidth/2-m);if(x<d){d=x;best=i}});return best};
+g.style.position='relative';
+g.onscroll=()=>$('#pos').textContent=(at()+1)+' / '+caps.length;
+const move=n=>{const c=g.children[Math.max(0,Math.min(caps.length-1,at()+n))];c.scrollIntoView({behavior:'smooth',inline:'center',block:'nearest'})};
+$('#prev').onclick=()=>move(-1);$('#next').onclick=()=>move(1);
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const pick=a=>a[Math.floor(Math.random()*a.length)];
+function burst(x,y,n=10){if(calm)return;for(let i=0;i<n;i++){const e=document.createElement('span');e.className='spark';e.textContent=pick(['💖','✨','🌸','💕','⭐']);e.style.left=x-10+'px';e.style.top=y-10+'px';const a=Math.random()*6.28,d=40+Math.random()*60;e.style.setProperty('--x',Math.cos(a)*d+'px');e.style.setProperty('--y',Math.sin(a)*d+'px');document.body.appendChild(e);setTimeout(()=>e.remove(),900)}}
+addEventListener('pointerdown',e=>burst(e.clientX,e.clientY,5));
+if(!calm)setInterval(()=>{const e=document.createElement('span');e.className='float';e.textContent=pick(['💗','🌸','🎈','🧸','✨']);e.style.left=Math.random()*90+'vw';e.style.fontSize=18+Math.random()*16+'px';document.body.appendChild(e);setTimeout(()=>e.remove(),9000)},900);
+function unlock(){if($('#letterwrap').style.display==='block')return;$('#letterwrap').style.display='block';$('#score').textContent='Letter unlocked 💌';hearts(50);setTimeout(()=>$('#letterwrap').scrollIntoView({behavior:'smooth'}),900)}
+const deck=[0,2,3,4,6,1].flatMap(i=>[i,i]);
+for(let i=deck.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[deck[i],deck[j]]=[deck[j],deck[i]]}
+let open=[],pairs=0;
+deck.forEach((n,k)=>{const c=document.createElement('button');c.className='card';c.dataset.n=n;c.setAttribute('aria-label','Hidden card '+(k+1));c.innerHTML=`<span class="f">🧸</span><span class="b"><img src="img/${n}.jpg" alt=""></span>`;
+c.onclick=()=>{if(open.length>1||c.classList.contains('on'))return;c.classList.add('on');c.setAttribute('aria-label',caps[n]);open.push(c);if(open.length<2)return;
+const [a,b]=open;
+if(a.dataset.n===b.dataset.n){open=[];pairs++;[a,b].forEach(x=>{x.classList.add('done');const r=x.getBoundingClientRect();burst(r.x+r.width/2,r.y+r.height/2,14)});$('#score').textContent=pick(['Yay!','So cute!','You got it!'])+' '+pairs+' / 6 pairs 💕';if(pairs===6)setTimeout(unlock,500)}
+else setTimeout(()=>{[a,b].forEach(x=>{x.classList.remove('on');x.setAttribute('aria-label','Hidden card')});open=[]},900)};
+$('#game').appendChild(c)});
+
+let cv;
+function setupScratch(){cv=document.createElement('canvas');const box=$('#scratch');box.appendChild(cv);cv.width=box.clientWidth;cv.height=box.clientHeight;const c=cv.getContext('2d');c.fillStyle='#d9758c';c.fillRect(0,0,cv.width,cv.height);c.fillStyle='#fff';c.font='700 18px sans-serif';c.textAlign='center';c.fillText('Scratch here',cv.width/2,cv.height/2);
+const rub=e=>{const r=cv.getBoundingClientRect();c.globalCompositeOperation='destination-out';c.beginPath();c.arc(e.clientX-r.left,e.clientY-r.top,24,0,7);c.fill()};
+cv.onpointerdown=e=>{cv.setPointerCapture(e.pointerId);rub(e)};cv.onpointermove=e=>{if(e.buttons)rub(e)}}
+$('#env').addEventListener('click',setupScratch,{once:true});
+
+</script>
+</body>
+</html>
